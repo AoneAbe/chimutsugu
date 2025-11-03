@@ -1,0 +1,33 @@
+# WordPress
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*-backup
+*.old
+
+# Temporary files
+*.tmp
+.cache/
+
+# OS generated files
+desktop.ini
