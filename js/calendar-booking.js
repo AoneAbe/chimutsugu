@@ -250,7 +250,7 @@ class CalendarBooking {
         }
 
         // 予約フォーム送信
-        document.getElementById('booking-form').addEventListener('submit', (e) => {
+        document.getElementById('calendar-booking-form').addEventListener('submit', (e) => {
             e.preventDefault();
             this.submitBooking();
         });
@@ -258,7 +258,7 @@ class CalendarBooking {
 
     // 予約送信
     async submitBooking() {
-        const formData = new FormData(document.getElementById('booking-form'));
+        const formData = new FormData(document.getElementById('calendar-booking-form'));
 
         const bookingData = {
             name: formData.get('name'),
@@ -315,7 +315,7 @@ class CalendarBooking {
 
     // フォームリセット
     resetForm() {
-        document.getElementById('booking-form').reset();
+        document.getElementById('calendar-booking-form').reset();
         document.getElementById('booking-form-section').style.display = 'none';
         this.selectedDate = null;
         this.selectedTime = null;

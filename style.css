@@ -229,6 +229,189 @@ h4 {
 }
 
 /* ========================================
+   バリュースライダーセクション
+======================================== */
+#value-slider {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    min-height: 100vh;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#value-slider .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+#value-slider h2 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--color-gray);
+    font-size: 20px;
+    max-width: 900px;
+    margin: -10px auto 80px;
+    line-height: 1.8;
+}
+
+/* スライダーコンテナ */
+.value-slider-container {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 各スライド */
+.value-slide {
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 80px 100px;
+    text-align: center;
+    pointer-events: none;
+}
+
+.value-slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    position: relative;
+    pointer-events: auto;
+}
+
+/* ナンバリング */
+.value-number {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-secondary);
+    background: rgba(90, 159, 140, 0.1);
+    padding: 12px 28px;
+    border-radius: 50px;
+    margin-bottom: 32px;
+    letter-spacing: 3px;
+}
+
+/* タイトル */
+.value-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 36px;
+    line-height: 1.4;
+}
+
+/* 説明文 */
+.value-description {
+    font-size: 22px;
+    line-height: 2.2;
+    color: var(--color-dark);
+    max-width: 950px;
+    margin: 0 auto;
+    font-weight: 400;
+}
+
+/* ドットインジケーター */
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 60px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #D1D5DB;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.dot:hover {
+    background: #9CA3AF;
+    transform: scale(1.1);
+}
+
+.dot.active {
+    background: var(--color-secondary);
+    width: 48px;
+    border-radius: 7px;
+    border-color: var(--color-secondary);
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    #value-slider {
+        padding: 60px 0;
+        min-height: 100vh;
+    }
+
+    #value-slider .container {
+        min-height: 85vh;
+    }
+
+    #value-slider h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+        font-size: 16px;
+        margin: -5px auto 50px;
+    }
+
+    .value-slide {
+        padding: 50px 20px;
+    }
+
+    .value-number {
+        font-size: 14px;
+        padding: 10px 20px;
+        margin-bottom: 24px;
+    }
+
+    .value-title {
+        font-size: 28px;
+        margin-bottom: 24px;
+    }
+
+    .value-description {
+        font-size: 17px;
+        line-height: 2;
+    }
+
+    .value-slider-container {
+        min-height: 500px;
+    }
+
+    .slider-dots {
+        margin-top: 40px;
+    }
+}
+
+/* アニメーションの微調整 */
+.value-slide.fade-out {
+    opacity: 0;
+    transform: translateX(-100px);
+}
+
+/* ========================================
    グリッドレイアウト
 ======================================== */
 .grid-3 {
@@ -300,8 +483,1138 @@ h4 {
 }
 
 /* ========================================
-   コーチカード
+   課題カード
 ======================================== */
+#challenges {
+    background-color: var(--color-background);
+}
+
+.challenge-card {
+    background: var(--color-white);
+    border: 2px solid var(--color-light-gray);
+    border-radius: 16px;
+    padding: 32px 28px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.challenge-card:hover {
+    border-color: var(--color-secondary);
+    box-shadow: 0 8px 24px rgba(90, 159, 140, 0.15);
+    transform: translateY(-4px);
+}
+
+.challenge-icon {
+    margin: 0 auto 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+}
+
+.challenge-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--color-secondary);
+    transition: all 0.3s ease;
+}
+
+.challenge-card:hover .challenge-icon img {
+    transform: scale(1.05);
+    border-color: var(--color-primary);
+}
+
+/* プレースホルダー用（後方互換性） */
+.icon-placeholder {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #E5E7EB 0%, #F3F4F6 100%);
+    border: 3px solid var(--color-light-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.challenge-card:hover .icon-placeholder {
+    border-color: var(--color-secondary);
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+}
+
+.challenge-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.challenge-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.challenge-list li {
+    padding: 10px 0 10px 32px;
+    color: var(--color-dark);
+    font-size: 14px;
+    line-height: 1.6;
+    position: relative;
+    border-bottom: 1px solid var(--color-light-gray);
+}
+
+.challenge-list li:last-child {
+    border-bottom: none;
+}
+
+.challenge-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--color-secondary);
+    border-radius: 3px;
+    background: var(--color-white);
+}
+
+.challenge-list li::after {
+    content: '✓';
+    position: absolute;
+    left: 3px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-secondary);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .challenge-card {
+        padding: 24px 20px;
+    }
+
+    .challenge-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .icon-placeholder {
+        width: 80px;
+        height: 80px;
+    }
+
+    .challenge-title {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .challenge-list li {
+        font-size: 13px;
+        padding: 8px 0 8px 28px;
+    }
+
+    .challenge-list li::before {
+        width: 16px;
+        height: 16px;
+    }
+
+    .challenge-list li::after {
+        font-size: 12px;
+        left: 2px;
+    }
+}
+
+/* ========================================
+   ベネフィット（左右分割カード型）
+======================================== */
+#benefits-overview {
+    background-color: var(--color-white);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.benefit-card {
+    background: var(--color-white);
+    border: 2px solid var(--color-light-gray);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    align-items: stretch;
+    gap: 32px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.benefit-card:hover {
+    border-color: var(--color-secondary);
+    box-shadow: 0 8px 24px rgba(90, 159, 140, 0.15);
+    transform: translateY(-4px);
+}
+
+/* 左側：課題 */
+.benefit-left {
+    flex: 0 0 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-right: 20px;
+}
+
+.benefit-icon {
+    margin-bottom: 16px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.benefit-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--color-secondary);
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon img {
+    transform: scale(1.05);
+    border-color: var(--color-primary);
+}
+
+/* プレースホルダー用（後方互換性） */
+.icon-placeholder-small {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #E5E7EB 0%, #F3F4F6 100%);
+    border: 3px solid var(--color-light-gray);
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover .icon-placeholder-small {
+    border-color: var(--color-secondary);
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+}
+
+.benefit-challenge {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.benefit-problem {
+    font-size: 14px;
+    color: var(--color-gray);
+    font-weight: 500;
+}
+
+/* 縦の区切り線 */
+.benefit-divider {
+    width: 2px;
+    background: linear-gradient(to bottom,
+        transparent 0%,
+        var(--color-light-gray) 20%,
+        var(--color-light-gray) 80%,
+        transparent 100%);
+    flex-shrink: 0;
+}
+
+/* 右側：解決策と成果 */
+.benefit-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.benefit-solution-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.benefit-solution-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.benefit-solution-list li {
+    padding: 6px 0 6px 24px;
+    color: var(--color-dark);
+    font-size: 14px;
+    line-height: 1.6;
+    position: relative;
+}
+
+.benefit-solution-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    color: var(--color-secondary);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* 成果部分 */
+.benefit-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+    border-radius: 8px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.result-arrow {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--color-secondary);
+    flex-shrink: 0;
+}
+
+.result-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-primary);
+    line-height: 1.5;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .benefit-card {
+        flex-direction: column;
+        padding: 24px 20px;
+        gap: 20px;
+    }
+
+    .benefit-left {
+        flex: none;
+        padding-right: 0;
+        padding-bottom: 20px;
+        border-bottom: 2px solid var(--color-light-gray);
+    }
+
+    .benefit-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .icon-placeholder-small {
+        width: 60px;
+        height: 60px;
+    }
+
+    .benefit-divider {
+        display: none;
+    }
+
+    .benefit-challenge {
+        font-size: 20px;
+    }
+
+    .benefit-solution-title {
+        font-size: 14px;
+    }
+
+    .benefit-solution-list li {
+        font-size: 13px;
+    }
+
+    .result-text {
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   コーチングとは（画面いっぱいセクション）
+======================================== */
+#what-is-coaching {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    padding: 0;
+}
+
+.coaching-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.coaching-content {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    min-height: 100vh;
+}
+
+/* 左側：画像 */
+.coaching-image {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.coaching-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* プレースホルダー用（後方互換性） */
+.image-placeholder-large {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 3/4;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+}
+
+/* 右側：説明 */
+.coaching-description {
+    display: flex;
+    flex-direction: column;
+    padding: 80px 60px;
+    overflow-y: auto;
+}
+
+/* 上部：説明文 */
+.coaching-intro {
+    margin-bottom: 40px;
+}
+
+.coaching-intro h2 {
+    font-size: 42px;
+    color: var(--color-primary);
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.coaching-intro h2::after {
+    margin: 16px 0 0 0;
+}
+
+/* 下部：2カラムグリッド */
+.coaching-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.coaching-lead {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-dark);
+    line-height: 1.8;
+    margin-bottom: 32px;
+    padding-left: 20px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.coaching-text {
+    margin-bottom: 40px;
+}
+
+.coaching-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+/* コーチングで得られること */
+.coaching-benefits {
+    margin-bottom: 0;
+}
+
+.coaching-benefits h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.coaching-benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.coaching-benefits-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: var(--color-white);
+    border-radius: 12px;
+    border: 2px solid var(--color-light-gray);
+    transition: all 0.3s ease;
+}
+
+.coaching-benefits-list li:hover {
+    border-color: var(--color-secondary);
+    box-shadow: 0 4px 12px rgba(90, 159, 140, 0.1);
+    transform: translateX(4px);
+}
+
+.benefit-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.benefit-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.benefit-content strong {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.benefit-content span {
+    font-size: 14px;
+    color: var(--color-gray);
+    line-height: 1.5;
+}
+
+/* コーチングの3つの原則 */
+.coaching-approach {
+    margin-top: 0;
+}
+
+.coaching-approach h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.approach-item {
+    padding: 20px;
+    background: var(--color-white);
+    border-radius: 12px;
+    border-left: 4px solid var(--color-secondary);
+    transition: all 0.3s ease;
+}
+
+.approach-item:hover {
+    box-shadow: 0 4px 12px rgba(90, 159, 140, 0.1);
+    transform: translateX(4px);
+}
+
+.approach-number {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-secondary);
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+.approach-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.approach-item p {
+    font-size: 14px;
+    color: var(--color-gray);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 1024px) {
+    .coaching-content {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .coaching-image {
+        min-height: 50vh;
+        padding: 40px;
+    }
+
+    .coaching-image img {
+        max-width: 400px;
+    }
+
+    .coaching-description {
+        padding: 60px 40px;
+    }
+
+    .coaching-details-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    #what-is-coaching {
+        min-height: auto;
+    }
+
+    .coaching-image {
+        min-height: 40vh;
+        padding: 30px;
+    }
+
+    .coaching-image img {
+        max-width: 300px;
+    }
+
+    .image-placeholder-large {
+        max-width: 300px;
+    }
+
+    .coaching-description {
+        padding: 40px 20px;
+    }
+
+    .coaching-intro h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .coaching-lead {
+        font-size: 18px;
+        margin-bottom: 24px;
+        padding-left: 16px;
+    }
+
+    .coaching-text p {
+        font-size: 15px;
+    }
+
+    .coaching-details-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .coaching-benefits h3,
+    .coaching-approach h3 {
+        font-size: 18px;
+    }
+
+    .benefit-icon {
+        font-size: 24px;
+    }
+
+    .benefit-content strong {
+        font-size: 15px;
+    }
+
+    .benefit-content span {
+        font-size: 13px;
+    }
+}
+
+/* ========================================
+   Chimutsuguとは（背景画像 + 中央カード型）
+======================================== */
+#why-chimutsugu {
+    padding: 0;
+}
+
+.chimutsugu-background {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    /* 実際の背景画像を使う場合は以下のように */
+    /* background: url('画像パス') center/cover no-repeat; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(44, 95, 124, 0.85);
+    /* グラデーションオーバーレイ */
+    background: linear-gradient(
+        135deg,
+        rgba(44, 95, 124, 0.9) 0%,
+        rgba(90, 159, 140, 0.85) 100%
+    );
+}
+
+.chimutsugu-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.chimutsugu-card {
+    background: var(--color-white);
+    border-radius: 24px;
+    padding: 60px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ヘッダー */
+.chimutsugu-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.chimutsugu-header h2 {
+    font-size: 48px;
+    color: var(--color-primary);
+    margin-bottom: 24px;
+}
+
+.chimutsugu-header h2::after {
+    margin: 20px auto 0;
+}
+
+.chimutsugu-mission {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-dark);
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+/* 名前の由来 */
+.chimutsugu-meaning {
+    margin-bottom: 50px;
+    padding-bottom: 50px;
+    border-bottom: 2px solid var(--color-light-gray);
+}
+
+.chimutsugu-meaning h3 {
+    font-size: 28px;
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.meaning-subtitle {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-secondary);
+    margin-bottom: 40px;
+}
+
+.meaning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.meaning-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--color-background);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.meaning-item:hover {
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 8px 24px rgba(90, 159, 140, 0.2);
+}
+
+.meaning-icon {
+    font-size: 56px;
+    margin-bottom: 20px;
+}
+
+.meaning-item h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.meaning-item p {
+    font-size: 14px;
+    color: var(--color-gray);
+    line-height: 1.7;
+}
+
+/* Chimutsuguの強み */
+.chimutsugu-strengths {
+    margin-bottom: 50px;
+}
+
+.chimutsugu-strengths h3 {
+    font-size: 28px;
+    color: var(--color-primary);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.strengths-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.strength-item {
+    display: flex;
+    gap: 20px;
+    padding: 24px;
+    background: var(--color-background);
+    border-radius: 12px;
+    border-left: 4px solid var(--color-secondary);
+    transition: all 0.3s ease;
+}
+
+.strength-item:hover {
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+    box-shadow: 0 4px 16px rgba(90, 159, 140, 0.15);
+    transform: translateX(4px);
+}
+
+.strength-number {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-secondary);
+    color: var(--color-white);
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.strength-content h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.strength-content p {
+    font-size: 14px;
+    color: var(--color-gray);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* CTA */
+.chimutsugu-cta {
+    text-align: center;
+    padding-top: 40px;
+    border-top: 2px solid var(--color-light-gray);
+}
+
+.cta-text {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-dark);
+    margin-bottom: 24px;
+}
+
+.btn-large {
+    font-size: 18px;
+    padding: 20px 48px;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 1024px) {
+    .chimutsugu-card {
+        padding: 50px 40px;
+    }
+
+    .meaning-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .strengths-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .chimutsugu-background {
+        padding: 60px 20px;
+        min-height: auto;
+    }
+
+    .chimutsugu-card {
+        padding: 40px 24px;
+    }
+
+    .chimutsugu-header h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .chimutsugu-mission {
+        font-size: 18px;
+    }
+
+    .chimutsugu-meaning h3,
+    .chimutsugu-strengths h3 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .meaning-subtitle {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .meaning-icon {
+        font-size: 48px;
+        margin-bottom: 16px;
+    }
+
+    .meaning-item {
+        padding: 24px 16px;
+    }
+
+    .meaning-item h4 {
+        font-size: 18px;
+    }
+
+    .strength-item {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .strength-number {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .strength-content h4 {
+        font-size: 16px;
+    }
+
+    .cta-text {
+        font-size: 18px;
+    }
+
+    .btn-large {
+        font-size: 16px;
+        padding: 16px 32px;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* ========================================
+   コーチ紹介セクション
+======================================== */
+#coaches {
+    background-color: var(--color-white);
+}
+
+.coaches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.coach-card-detailed {
+    background: var(--color-white);
+    border: 2px solid var(--color-light-gray);
+    border-radius: 20px;
+    padding: 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.coach-card-detailed:hover {
+    border-color: var(--color-secondary);
+    box-shadow: 0 8px 30px rgba(90, 159, 140, 0.15);
+    transform: translateY(-4px);
+}
+
+/* コーチヘッダー */
+.coach-header {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    padding: 30px;
+    text-align: center;
+}
+
+.coach-image-container {
+    margin-bottom: 20px;
+}
+
+.coach-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid var(--color-white);
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.coach-title-area {
+    color: var(--color-white);
+}
+
+.coach-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--color-white);
+}
+
+.coach-credentials {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* コーチコンテンツ */
+.coach-content {
+    padding: 32px;
+}
+
+.coach-section {
+    margin-bottom: 24px;
+}
+
+.coach-section:last-child {
+    margin-bottom: 0;
+}
+
+.coach-section h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--color-light-gray);
+}
+
+.coach-section p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-dark);
+}
+
+.coach-message {
+    background: linear-gradient(135deg, #F0F9F6 0%, #E8F5F1 100%);
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.coach-message h4 {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.coach-message p {
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .coaches-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .coach-header {
+        padding: 24px;
+    }
+
+    .coach-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .coach-name {
+        font-size: 20px;
+    }
+
+    .coach-credentials {
+        font-size: 13px;
+    }
+
+    .coach-content {
+        padding: 24px 20px;
+    }
+
+    .coach-section h4 {
+        font-size: 15px;
+    }
+
+    .coach-section p {
+        font-size: 13px;
+    }
+}
+
+/* 旧スタイル（後方互換性のため残す） */
 .coach-card {
     background: var(--color-white);
     border: 1px solid var(--color-light-gray);
@@ -320,13 +1633,6 @@ h4 {
     background: var(--color-light-gray);
 }
 
-.coach-name {
-    color: var(--color-dark);
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 8px;
-}
-
 .coach-tags {
     display: flex;
     flex-wrap: wrap;
@@ -342,6 +1648,270 @@ h4 {
     border-radius: 12px;
     font-size: 12px;
     font-weight: 500;
+}
+
+/* ========================================
+   プランセクション
+======================================== */
+#plans {
+    background-color: var(--color-background);
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.plan-card {
+    background: var(--color-white);
+    border: 2px solid var(--color-light-gray);
+    border-radius: 16px;
+    padding: 32px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    position: relative;
+}
+
+.plan-card:hover {
+    border-color: var(--color-secondary);
+    box-shadow: 0 8px 24px rgba(90, 159, 140, 0.15);
+    transform: translateY(-4px);
+}
+
+.plan-card.featured {
+    border-color: var(--color-secondary);
+    border-width: 3px;
+}
+
+.plan-badge {
+    position: absolute;
+    top: -12px;
+    right: 24px;
+    background: var(--color-secondary);
+    color: var(--color-white);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.plan-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.plan-description {
+    font-size: 14px;
+    color: var(--color-gray);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.plan-target {
+    background: var(--color-background);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.plan-target strong {
+    color: var(--color-primary);
+}
+
+/* プラン詳細 */
+.plan-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid var(--color-light-gray);
+}
+
+.plan-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-label {
+    font-size: 12px;
+    color: var(--color-gray);
+    font-weight: 600;
+}
+
+.detail-value {
+    font-size: 14px;
+    color: var(--color-dark);
+    font-weight: 700;
+}
+
+/* プラン内容・成果 */
+.plan-features,
+.plan-results {
+    margin-bottom: 20px;
+}
+
+.plan-features h4,
+.plan-results h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.plan-features ul,
+.plan-results ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.plan-features ul li,
+.plan-results ul li {
+    padding: 8px 0 8px 24px;
+    font-size: 14px;
+    color: var(--color-dark);
+    line-height: 1.6;
+    position: relative;
+}
+
+.plan-features ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    color: var(--color-secondary);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.plan-results ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    color: var(--color-secondary);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* オプション項目 */
+.plan-options {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--color-light-gray);
+}
+
+.option-item {
+    padding: 12px 16px;
+    background: var(--color-background);
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.option-item h5 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 6px;
+}
+
+.option-description {
+    font-size: 13px;
+    color: var(--color-gray);
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.option-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.option-period {
+    font-size: 12px;
+    color: var(--color-gray);
+    font-weight: 600;
+}
+
+.option-price {
+    font-size: 14px;
+    color: var(--color-secondary);
+    font-weight: 700;
+    margin: 0;
+}
+
+/* 料金注釈 */
+.plan-pricing-note {
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.plan-pricing-note p {
+    font-size: 12px;
+    color: var(--color-gray);
+    margin: 0;
+    font-style: italic;
+}
+
+/* プラン注釈 */
+.plan-note {
+    background: var(--color-background);
+    padding: 12px 16px;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-secondary);
+}
+
+.plan-note p {
+    font-size: 13px;
+    color: var(--color-gray);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* プランフッター */
+.plans-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 40px;
+    border-top: 2px solid var(--color-light-gray);
+}
+
+.footer-note {
+    font-size: 14px;
+    color: var(--color-gray);
+    margin-bottom: 24px;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .plans-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .plan-card {
+        padding: 24px 20px;
+    }
+
+    .plan-title {
+        font-size: 20px;
+    }
+
+    .plan-details {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
 }
 
 /* ========================================
@@ -522,6 +2092,65 @@ h4 {
     color: var(--color-danger);
     font-size: 13px;
     margin-top: 4px;
+}
+
+/* フォームメッセージ（送信結果） */
+.form-message {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    line-height: 1.6;
+    border: 2px solid;
+    animation: slideIn 0.3s ease;
+}
+
+.form-message-success {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.form-message-error {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 日時選択フォーム */
+.datetime-selector {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.date-input-wrapper,
+.time-input-wrapper {
+    width: 100%;
+}
+
+.date-input,
+.time-select {
+    width: 100%;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 600px) {
+    .datetime-selector {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
 }
 
 /* ========================================
