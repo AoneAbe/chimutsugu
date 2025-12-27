@@ -1,0 +1,90 @@
+=====================================
+Chimutsugu 予約システム セットアップ手順
+=====================================
+
+【1】データベーステーブル作成
+--------------------------------------
+PhpMyAdminで以下のSQLを実行：
+ファイル: create_booking_table.sql
+
+または、WordPressで一度だけ以下を実行：
+1. functions.php の最後に追加して保存：
+   chimutsugu_create_booking_table();
+
+2. ブラウザでサイトにアクセス（1回実行される）
+
+3. 上記の行を削除して保存
+
+
+【2】WordPress管理画面で確認
+--------------------------------------
+左メニューに「Chimutsugu予約」が追加されます
+
+サブメニュー:
+- 予約管理（一覧）
+- API設定（GAS連携用）
+
+
+【3】Google Apps Script 設定
+--------------------------------------
+1. Googleスプレッドシート作成
+
+2. 拡張機能 → Apps Script
+
+3. gas-sample-script.js の内容をコピー＆ペースト
+
+4. 以下を設定:
+   - WORDPRESS_API_URL: WordPress管理画面「API設定」で確認
+   - API_KEY: 同じく「API設定」で確認
+   - SHEET_NAME: '予約データ' (変更可)
+
+5. 保存して実行権限を承認
+
+6. トリガー設定:
+   - 関数: syncBookingsFromWordPress
+   - イベント: 時間主導型
+   - 間隔: 1時間おき（推奨）
+
+
+【4】動作確認
+--------------------------------------
+1. サイトのフォームから予約を送信
+
+2. WordPress管理画面「Chimutsugu予約」で確認
+
+3. GASを手動実行してスプレッドシートに転記されるか確認
+
+
+【5】トラブルシューティング
+--------------------------------------
+■ テーブルが作成されない
+→ PhpMyAdminで create_booking_table.sql を直接実行
+
+■ 予約が保存されない
+→ PHPエラーログを確認
+→ データベース接続を確認
+
+■ GASでエラーが出る
+→ APIキーが正しいか確認
+→ URLが正しいか確認（末尾のスラッシュに注意）
+→ GASの実行ログを確認
+
+
+【重要なファイル】
+--------------------------------------
+- functions.php: メイン処理
+- page-booking-confirm.php: 確認ページ
+- page-booking-complete.php: 完了ページ（DB保存）
+- gas-sample-script.js: GASサンプルコード
+- create_booking_table.sql: テーブル作成SQL
+
+
+【APIエンドポイント】
+--------------------------------------
+■ 予約データ取得
+GET /wp-json/chimutsugu/v1/bookings?status=pending
+Header: X-API-Key: {APIキー}
+
+■ 同期完了マーク
+POST /wp-json/chimutsugu/v1/bookings/{id}/sync
+Header: X-API-Key: {APIキー}

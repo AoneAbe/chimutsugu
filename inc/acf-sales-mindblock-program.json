@@ -1,0 +1,956 @@
+[
+    {
+        "key": "group_sales_mindblock_program",
+        "title": "営業職向けマインドブロック解消プログラム",
+        "fields": [
+            {
+                "key": "field_hero_title",
+                "label": "ヒーロータイトル",
+                "name": "hero_title",
+                "type": "textarea",
+                "instructions": "ファーストビューのメインタイトル",
+                "required": 0,
+                "default_value": "営業の「売れない」は、研修では解決しない。<br>マインドブロックを取り除けば、営業は変わる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hero_subtitle",
+                "label": "ヒーローサブタイトル",
+                "name": "hero_subtitle",
+                "type": "textarea",
+                "instructions": "ファーストビューのサブタイトル",
+                "required": 0,
+                "default_value": "スキルは十分なのに成果が出ない営業担当者。<br>その原因は「心理的ハードル」にあります。",
+                "rows": 2
+            },
+            {
+                "key": "field_hero_cta_text",
+                "label": "CTAボタンテキスト",
+                "name": "hero_cta_text",
+                "type": "text",
+                "instructions": "ヒーローセクションのボタンテキスト",
+                "required": 0,
+                "default_value": "無料相談を予約する"
+            },
+            {
+                "key": "field_pain_section_title",
+                "label": "痛みセクションタイトル",
+                "name": "pain_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな課題、抱えていませんか?"
+            },
+            {
+                "key": "field_pain_point_1_icon",
+                "label": "痛みポイント1 アイコン",
+                "name": "pain_point_1_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "💰"
+            },
+            {
+                "key": "field_pain_point_1_text",
+                "label": "痛みポイント1 テキスト",
+                "name": "pain_point_1_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業研修に投資しても、成績が伸びない社員がいる"
+            },
+            {
+                "key": "field_pain_point_2_icon",
+                "label": "痛みポイント2 アイコン",
+                "name": "pain_point_2_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "📉"
+            },
+            {
+                "key": "field_pain_point_2_text",
+                "label": "痛みポイント2 テキスト",
+                "name": "pain_point_2_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "スキルはあるはずなのに、なぜか数字が上がらない"
+            },
+            {
+                "key": "field_pain_point_3_icon",
+                "label": "痛みポイント3 アイコン",
+                "name": "pain_point_3_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "😰"
+            },
+            {
+                "key": "field_pain_point_3_text",
+                "label": "痛みポイント3 テキスト",
+                "name": "pain_point_3_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "自社サービスの価格に対して、営業自身が自信を持てていない"
+            },
+            {
+                "key": "field_pain_point_4_icon",
+                "label": "痛みポイント4 アイコン",
+                "name": "pain_point_4_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "🤔"
+            },
+            {
+                "key": "field_pain_point_4_text",
+                "label": "痛みポイント4 テキスト",
+                "name": "pain_point_4_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "架電数・訪問数は増えても、成約率が低いまま"
+            },
+            {
+                "key": "field_pain_point_5_icon",
+                "label": "痛みポイント5 アイコン",
+                "name": "pain_point_5_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "💸"
+            },
+            {
+                "key": "field_pain_point_5_text",
+                "label": "痛みポイント5 テキスト",
+                "name": "pain_point_5_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "採用・育成コストをかけたのに、早期退職してしまう"
+            },
+            {
+                "key": "field_why_section_title",
+                "label": "なぜマインドブロック セクションタイトル",
+                "name": "why_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "なぜマインドブロックに着目するのか"
+            },
+            {
+                "key": "field_why_section_subtitle",
+                "label": "なぜマインドブロック サブタイトル",
+                "name": "why_section_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "多くの企業が見落としている真実"
+            },
+            {
+                "key": "field_why_wrong_approach_1",
+                "label": "間違ったアプローチ1",
+                "name": "why_wrong_approach_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "スキル研修を増やす → 成果が出ない"
+            },
+            {
+                "key": "field_why_wrong_approach_2",
+                "label": "間違ったアプローチ2",
+                "name": "why_wrong_approach_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "叱咤激励で奮起させる → 一時的な効果のみ"
+            },
+            {
+                "key": "field_why_wrong_approach_3",
+                "label": "間違ったアプローチ3",
+                "name": "why_wrong_approach_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "目標管理を厳しくする → プレッシャーで萎縮"
+            },
+            {
+                "key": "field_why_right_approach",
+                "label": "正しいアプローチ",
+                "name": "why_right_approach",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "マインドブロックを解消する → 持続的な成長"
+            },
+            {
+                "key": "field_why_root_cause_title",
+                "label": "根本原因 タイトル",
+                "name": "why_root_cause_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "根本原因"
+            },
+            {
+                "key": "field_why_root_cause_1",
+                "label": "根本原因1",
+                "name": "why_root_cause_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「自分には売れない」"
+            },
+            {
+                "key": "field_why_root_cause_2",
+                "label": "根本原因2",
+                "name": "why_root_cause_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「この価格は高すぎる」"
+            },
+            {
+                "key": "field_why_root_cause_3",
+                "label": "根本原因3",
+                "name": "why_root_cause_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「断られるのが怖い」"
+            },
+            {
+                "key": "field_why_explanation_1",
+                "label": "説明1",
+                "name": "why_explanation_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "これらは無意識の思い込み(マインドブロック)"
+            },
+            {
+                "key": "field_why_explanation_2",
+                "label": "説明2",
+                "name": "why_explanation_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本人も気づいていない心理的ハードル"
+            },
+            {
+                "key": "field_why_explanation_3",
+                "label": "説明3",
+                "name": "why_explanation_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "スキル研修では解決できない領域"
+            },
+            {
+                "key": "field_limitation_section_title",
+                "label": "社内対応の限界 セクションタイトル",
+                "name": "limitation_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内対応の限界"
+            },
+            {
+                "key": "field_limitation_1_title",
+                "label": "限界1 タイトル",
+                "name": "limitation_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司には「弱音」を吐けない"
+            },
+            {
+                "key": "field_limitation_1_description",
+                "label": "限界1 説明",
+                "name": "limitation_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "評価される立場のため、「売れない理由」を本音で話せない。マネージャーも忙しく、心理面まで深掘りする時間がない。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_2_title",
+                "label": "限界2 タイトル",
+                "name": "limitation_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「根性論」では解決しない"
+            },
+            {
+                "key": "field_limitation_2_description",
+                "label": "限界2 説明",
+                "name": "limitation_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「頑張れ」「やる気を出せ」では心理的ハードルは解消されない。むしろプレッシャーで悪化することも。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_3_title",
+                "label": "限界3 タイトル",
+                "name": "limitation_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "研修では表面的な対応に"
+            },
+            {
+                "key": "field_limitation_3_description",
+                "label": "限界3 説明",
+                "name": "limitation_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "集合研修では個人の深い悩みに対応できない。心理的な問題は1on1でなければ扱えない。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_4_title",
+                "label": "限界4 タイトル",
+                "name": "limitation_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「辞める」選択肢しか見えなくなる"
+            },
+            {
+                "key": "field_limitation_4_description",
+                "label": "限界4 説明",
+                "name": "limitation_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内で解決できないと、「自分は営業に向いていない」と判断。優秀な人材が離職してしまう。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_1_number",
+                "label": "第三者コーチ1 番号",
+                "name": "third_party_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_third_party_1_title",
+                "label": "第三者コーチ1 タイトル",
+                "name": "third_party_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業特化のコーチング"
+            },
+            {
+                "key": "field_third_party_1_description",
+                "label": "第三者コーチ1 説明",
+                "name": "third_party_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業職のマインドブロック解消に特化。金銭に関する心理的抵抗の解消。自社サービスへの自信の回復。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_2_number",
+                "label": "第三者コーチ2 番号",
+                "name": "third_party_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_third_party_2_title",
+                "label": "第三者コーチ2 タイトル",
+                "name": "third_party_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "短期集中プログラム"
+            },
+            {
+                "key": "field_third_party_2_description",
+                "label": "第三者コーチ2 説明",
+                "name": "third_party_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3回(1.5ヶ月)で完結。2週間に1回のペースで無理なく実施。忙しい営業担当者でも参加しやすい。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_3_number",
+                "label": "第三者コーチ3 番号",
+                "name": "third_party_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_third_party_3_title",
+                "label": "第三者コーチ3 タイトル",
+                "name": "third_party_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "完全個別対応"
+            },
+            {
+                "key": "field_third_party_3_description",
+                "label": "第三者コーチ3 説明",
+                "name": "third_party_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1セッション(60分/回)。個人の課題に合わせたアプローチ。守秘義務を徹底した安心できる環境。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_4_number",
+                "label": "第三者コーチ4 番号",
+                "name": "third_party_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_third_party_4_title",
+                "label": "第三者コーチ4 タイトル",
+                "name": "third_party_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "実践重視の設計"
+            },
+            {
+                "key": "field_third_party_4_description",
+                "label": "第三者コーチ4 説明",
+                "name": "third_party_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "セッション間で実践→振り返り。小さな成功体験の積み重ね。行動量と成約率の両面改善。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_session",
+                "label": "フロー1 セッション番号",
+                "name": "flow_1_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第1回"
+            },
+            {
+                "key": "field_flow_1_title",
+                "label": "フロー1 タイトル",
+                "name": "flow_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "マインドブロックの可視化"
+            },
+            {
+                "key": "field_flow_1_duration",
+                "label": "フロー1 時間",
+                "name": "flow_1_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_1_description",
+                "label": "フロー1 説明",
+                "name": "flow_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "現状のヒアリングと深堀り。思い込みの構造分析。小さな成功体験の発掘。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_interval",
+                "label": "フロー1 実践期間",
+                "name": "flow_1_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "実践期間(2週間)"
+            },
+            {
+                "key": "field_flow_2_session",
+                "label": "フロー2 セッション番号",
+                "name": "flow_2_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第2回"
+            },
+            {
+                "key": "field_flow_2_title",
+                "label": "フロー2 タイトル",
+                "name": "flow_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "実践フィードバック"
+            },
+            {
+                "key": "field_flow_2_duration",
+                "label": "フロー2 時間",
+                "name": "flow_2_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_2_description",
+                "label": "フロー2 説明",
+                "name": "flow_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "実践した変化の確認。新たな気づきの共有。具体的な行動計画の調整。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_2_interval",
+                "label": "フロー2 実践期間",
+                "name": "flow_2_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "実践期間(2週間)"
+            },
+            {
+                "key": "field_flow_3_session",
+                "label": "フロー3 セッション番号",
+                "name": "flow_3_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第3回"
+            },
+            {
+                "key": "field_flow_3_title",
+                "label": "フロー3 タイトル",
+                "name": "flow_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "成果確認と継続提案"
+            },
+            {
+                "key": "field_flow_3_duration",
+                "label": "フロー3 時間",
+                "name": "flow_3_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_3_description",
+                "label": "フロー3 説明",
+                "name": "flow_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "全体の振り返りと成果確認。今後の課題と成長の方向性。継続コーチングへの移行提案。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_3_interval",
+                "label": "フロー3 実践期間",
+                "name": "flow_3_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "(なし)"
+            },
+            {
+                "key": "field_target_section_title",
+                "label": "ターゲット セクションタイトル",
+                "name": "target_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな方に最適"
+            },
+            {
+                "key": "field_target_employee_1",
+                "label": "ターゲット従業員1",
+                "name": "target_employee_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業成績が伸び悩んでいる方"
+            },
+            {
+                "key": "field_target_employee_2",
+                "label": "ターゲット従業員2",
+                "name": "target_employee_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "スキルはあるが自信が持てない方"
+            },
+            {
+                "key": "field_target_employee_3",
+                "label": "ターゲット従業員3",
+                "name": "target_employee_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "自社サービスの価格に心理的抵抗がある方"
+            },
+            {
+                "key": "field_target_employee_4",
+                "label": "ターゲット従業員4",
+                "name": "target_employee_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "架電・訪問に心理的ハードルを感じる方"
+            },
+            {
+                "key": "field_target_employee_5",
+                "label": "ターゲット従業員5",
+                "name": "target_employee_5",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業職としての適性に悩んでいる方"
+            },
+            {
+                "key": "field_target_industry_1",
+                "label": "ターゲット業界1",
+                "name": "target_industry_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "IT/SaaS企業"
+            },
+            {
+                "key": "field_target_industry_2",
+                "label": "ターゲット業界2",
+                "name": "target_industry_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "不動産・金融業界"
+            },
+            {
+                "key": "field_target_industry_3",
+                "label": "ターゲット業界3",
+                "name": "target_industry_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "BtoB営業組織"
+            },
+            {
+                "key": "field_target_industry_4",
+                "label": "ターゲット業界4",
+                "name": "target_industry_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "高単価商材を扱う企業"
+            },
+            {
+                "key": "field_hr_benefits_title",
+                "label": "人事メリット セクションタイトル",
+                "name": "hr_benefits_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "管理職・人事部門のメリット"
+            },
+            {
+                "key": "field_hr_benefit_1_number",
+                "label": "人事メリット1 番号",
+                "name": "hr_benefit_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_hr_benefit_1_title",
+                "label": "人事メリット1 タイトル",
+                "name": "hr_benefit_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業マネージャーの負担軽減"
+            },
+            {
+                "key": "field_hr_benefit_1_description",
+                "label": "人事メリット1 説明",
+                "name": "hr_benefit_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「伸び悩み社員」の課題を専門家が解決。数字だけでなく、心理面からのアプローチで根本解決。マネージャーは戦略立案に集中できる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_2_number",
+                "label": "人事メリット2 番号",
+                "name": "hr_benefit_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_hr_benefit_2_title",
+                "label": "人事メリット2 タイトル",
+                "name": "hr_benefit_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "離職防止効果"
+            },
+            {
+                "key": "field_hr_benefit_2_description",
+                "label": "人事メリット2 説明",
+                "name": "hr_benefit_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業成績不振による自己評価低下を防止。「自分には向いていない」という誤解を解消。採用・育成コストの無駄を削減。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_3_number",
+                "label": "人事メリット3 番号",
+                "name": "hr_benefit_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_hr_benefit_3_title",
+                "label": "人事メリット3 タイトル",
+                "name": "hr_benefit_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "組織全体への波及"
+            },
+            {
+                "key": "field_hr_benefit_3_description",
+                "label": "人事メリット3 説明",
+                "name": "hr_benefit_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1人の変化がチーム全体のモチベーションに影響。成功事例が他の営業担当者の刺激に。ポジティブな営業文化の醸成。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_4_number",
+                "label": "人事メリット4 番号",
+                "name": "hr_benefit_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_hr_benefit_4_title",
+                "label": "人事メリット4 タイトル",
+                "name": "hr_benefit_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "柔軟な導入が可能"
+            },
+            {
+                "key": "field_hr_benefit_4_description",
+                "label": "人事メリット4 説明",
+                "name": "hr_benefit_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1名から実施可能。まずは1名で効果を確認後、展開を検討。低リスクで始められる。",
+                "rows": 3
+            },
+            {
+                "key": "field_period",
+                "label": "期間",
+                "name": "period",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3回セッション(1.5ヶ月)"
+            },
+            {
+                "key": "field_frequency",
+                "label": "頻度",
+                "name": "frequency",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2週間に1回"
+            },
+            {
+                "key": "field_duration",
+                "label": "時間",
+                "name": "duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分/回"
+            },
+            {
+                "key": "field_format",
+                "label": "形式",
+                "name": "format",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1(完全個別対応)"
+            },
+            {
+                "key": "field_method",
+                "label": "実施方法",
+                "name": "method",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "オンライン/対面 選択可"
+            },
+            {
+                "key": "field_price",
+                "label": "価格",
+                "name": "price",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "30,000円/名(税込)"
+            },
+            {
+                "key": "field_min_participants",
+                "label": "最小参加人数",
+                "name": "min_participants",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1名から実施可能"
+            },
+            {
+                "key": "field_continuation",
+                "label": "継続サポート",
+                "name": "continuation",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3ヶ月目以降、月額サブスクで継続サポート可能"
+            },
+            {
+                "key": "field_faq_1_question",
+                "label": "FAQ1 質問",
+                "name": "faq_1_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業研修との違いは何ですか?"
+            },
+            {
+                "key": "field_faq_1_answer",
+                "label": "FAQ1 回答",
+                "name": "faq_1_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "営業研修は「スキル・知識」を教えるものですが、本プログラムは「心理的ハードル(マインドブロック)」を取り除くことに特化しています。スキルは十分にあるのに成果が出ない営業担当者に効果的です。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_2_question",
+                "label": "FAQ2 質問",
+                "name": "faq_2_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "効果はどのくらいで実感できますか?"
+            },
+            {
+                "key": "field_faq_2_answer",
+                "label": "FAQ2 回答",
+                "name": "faq_2_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "個人差はありますが、多くの方が第1回セッション後から変化を実感されています。「価格を堂々と伝えられるようになった」「架電への抵抗感が減った」など、早い段階で心理的な変化が現れます。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_3_question",
+                "label": "FAQ3 質問",
+                "name": "faq_3_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本人が「マインドブロックがある」と自覚していなくても効果はありますか?"
+            },
+            {
+                "key": "field_faq_3_answer",
+                "label": "FAQ3 回答",
+                "name": "faq_3_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "はい、効果があります。むしろ、本人が自覚していないマインドブロックこそ、根深い課題です。コーチとの対話を通じて「自分でも気づいていなかった思い込み」が明確になり、それが解消されることで大きな変化が生まれます。",
+                "rows": 4
+            },
+            {
+                "key": "field_meta_description",
+                "label": "メタディスクリプション",
+                "name": "meta_description",
+                "type": "textarea",
+                "instructions": "SEO用のメタディスクリプション",
+                "required": 0,
+                "default_value": "営業職のマインドブロック解消に特化したプログラム。スキルはあるのに成果が出ない営業担当者の心理的ハードルを解消。3回(1.5ヶ月)の短期集中型1on1コーチング。",
+                "rows": 3
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-hr-program-lp.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "営業職向けマインドブロック解消プログラム用のカスタムフィールド",
+        "show_in_rest": 0
+    }
+]

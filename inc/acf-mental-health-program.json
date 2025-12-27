@@ -1,0 +1,956 @@
+[
+    {
+        "key": "group_mental_health_program",
+        "title": "メンタルヘルスケアプログラム",
+        "fields": [
+            {
+                "key": "field_hero_title",
+                "label": "ヒーロータイトル",
+                "name": "hero_title",
+                "type": "textarea",
+                "instructions": "ファーストビューのメインタイトル",
+                "required": 0,
+                "default_value": "社員のメンタル不調は、<br>「予兆」の段階で対応できる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hero_subtitle",
+                "label": "ヒーローサブタイトル",
+                "name": "hero_subtitle",
+                "type": "textarea",
+                "instructions": "ファーストビューのサブタイトル",
+                "required": 0,
+                "default_value": "休職・離職に至る前に。<br>第三者だから話せる「本音」を引き出し、早期ケアを実現。",
+                "rows": 2
+            },
+            {
+                "key": "field_hero_cta_text",
+                "label": "CTAボタンテキスト",
+                "name": "hero_cta_text",
+                "type": "text",
+                "instructions": "ヒーローセクションのボタンテキスト",
+                "required": 0,
+                "default_value": "無料相談を予約する"
+            },
+            {
+                "key": "field_pain_section_title",
+                "label": "痛みセクションタイトル",
+                "name": "pain_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな課題、抱えていませんか?"
+            },
+            {
+                "key": "field_pain_point_1_icon",
+                "label": "痛みポイント1 アイコン",
+                "name": "pain_point_1_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "😞"
+            },
+            {
+                "key": "field_pain_point_1_text",
+                "label": "痛みポイント1 テキスト",
+                "name": "pain_point_1_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "突然の休職・退職で、組織運営に支障が出る"
+            },
+            {
+                "key": "field_pain_point_2_icon",
+                "label": "痛みポイント2 アイコン",
+                "name": "pain_point_2_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "😰"
+            },
+            {
+                "key": "field_pain_point_2_text",
+                "label": "痛みポイント2 テキスト",
+                "name": "pain_point_2_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンタル不調の兆候に気づけず、手遅れになってしまう"
+            },
+            {
+                "key": "field_pain_point_3_icon",
+                "label": "痛みポイント3 アイコン",
+                "name": "pain_point_3_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "🤐"
+            },
+            {
+                "key": "field_pain_point_3_text",
+                "label": "痛みポイント3 テキスト",
+                "name": "pain_point_3_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社員が「大丈夫です」と言うが、本当のところがわからない"
+            },
+            {
+                "key": "field_pain_point_4_icon",
+                "label": "痛みポイント4 アイコン",
+                "name": "pain_point_4_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "💼"
+            },
+            {
+                "key": "field_pain_point_4_text",
+                "label": "痛みポイント4 テキスト",
+                "name": "pain_point_4_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司・人事が相談窓口になると、本音を引き出せない"
+            },
+            {
+                "key": "field_pain_point_5_icon",
+                "label": "痛みポイント5 アイコン",
+                "name": "pain_point_5_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "📉"
+            },
+            {
+                "key": "field_pain_point_5_text",
+                "label": "痛みポイント5 テキスト",
+                "name": "pain_point_5_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "休職者の復職後、再発・再休職のリスクが高い"
+            },
+            {
+                "key": "field_why_section_title",
+                "label": "なぜ予防的ケアに着目するのか セクションタイトル",
+                "name": "why_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "なぜ予防的ケアに着目するのか"
+            },
+            {
+                "key": "field_why_section_subtitle",
+                "label": "なぜ予防的ケアに着目するのか サブタイトル",
+                "name": "why_section_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "重症化してからでは遅い"
+            },
+            {
+                "key": "field_why_wrong_approach_1",
+                "label": "間違ったアプローチ1",
+                "name": "why_wrong_approach_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "産業医面談を実施 → 形式的になりがち"
+            },
+            {
+                "key": "field_why_wrong_approach_2",
+                "label": "間違ったアプローチ2",
+                "name": "why_wrong_approach_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司が定期面談 → 本音を言えない"
+            },
+            {
+                "key": "field_why_wrong_approach_3",
+                "label": "間違ったアプローチ3",
+                "name": "why_wrong_approach_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "ストレスチェック → 結果が出るだけで終わる"
+            },
+            {
+                "key": "field_why_right_approach",
+                "label": "正しいアプローチ",
+                "name": "why_right_approach",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第三者による予防的ケア → 早期発見・早期対応"
+            },
+            {
+                "key": "field_why_root_cause_title",
+                "label": "根本原因 タイトル",
+                "name": "why_root_cause_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "根本原因"
+            },
+            {
+                "key": "field_why_root_cause_1",
+                "label": "根本原因1",
+                "name": "why_root_cause_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「弱音を吐けない」職場文化"
+            },
+            {
+                "key": "field_why_root_cause_2",
+                "label": "根本原因2",
+                "name": "why_root_cause_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「評価が下がるかも」という不安"
+            },
+            {
+                "key": "field_why_root_cause_3",
+                "label": "根本原因3",
+                "name": "why_root_cause_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「誰にも相談できない」孤立"
+            },
+            {
+                "key": "field_why_explanation_1",
+                "label": "説明1",
+                "name": "why_explanation_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内では「大丈夫です」と言うしかない環境"
+            },
+            {
+                "key": "field_why_explanation_2",
+                "label": "説明2",
+                "name": "why_explanation_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "限界まで我慢して、突然爆発・休職"
+            },
+            {
+                "key": "field_why_explanation_3",
+                "label": "説明3",
+                "name": "why_explanation_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "予兆の段階で対応できれば、重症化を防げる"
+            },
+            {
+                "key": "field_limitation_section_title",
+                "label": "社内対応の限界 セクションタイトル",
+                "name": "limitation_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内対応の限界"
+            },
+            {
+                "key": "field_limitation_1_title",
+                "label": "限界1 タイトル",
+                "name": "limitation_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「弱音」を吐けない文化"
+            },
+            {
+                "key": "field_limitation_1_description",
+                "label": "限界1 説明",
+                "name": "limitation_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "評価される立場のため、不調を言い出せない。「頑張ります」と言うしかない雰囲気。本音と建前の乖離が大きい。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_2_title",
+                "label": "限界2 タイトル",
+                "name": "limitation_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "産業医面談は「最後の砦」"
+            },
+            {
+                "key": "field_limitation_2_description",
+                "label": "限界2 説明",
+                "name": "limitation_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "産業医面談は既に深刻な状態になってから。予防的なケアとしては機能しにくい。頻度も年1〜2回程度。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_3_title",
+                "label": "限界3 タイトル",
+                "name": "limitation_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司・人事は「当事者」"
+            },
+            {
+                "key": "field_limitation_3_description",
+                "label": "限界3 説明",
+                "name": "limitation_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "職場の問題が原因の場合、上司には話せない。人事も組織側の立場のため、率直に話しづらい。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_4_title",
+                "label": "限界4 タイトル",
+                "name": "limitation_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "ストレスチェックだけでは不十分"
+            },
+            {
+                "key": "field_limitation_4_description",
+                "label": "限界4 説明",
+                "name": "limitation_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "チェック結果が出ても、具体的なケアにつながらない。「高ストレス者」というレッテルを恐れて、正直に答えない。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_1_number",
+                "label": "第三者コーチ1 番号",
+                "name": "third_party_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_third_party_1_title",
+                "label": "第三者コーチ1 タイトル",
+                "name": "third_party_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本音を話せる安全な場"
+            },
+            {
+                "key": "field_third_party_1_description",
+                "label": "第三者コーチ1 説明",
+                "name": "third_party_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "評価に関係ない第三者だから、率直に話せる。職場の愚痴、上司への不満、キャリアの迷い。すべて受け止める守秘義務を徹底。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_2_number",
+                "label": "第三者コーチ2 番号",
+                "name": "third_party_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_third_party_2_title",
+                "label": "第三者コーチ2 タイトル",
+                "name": "third_party_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "予防的な定期ケア"
+            },
+            {
+                "key": "field_third_party_2_description",
+                "label": "第三者コーチ2 説明",
+                "name": "third_party_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月1回の継続セッション。予兆の段階で気づき、対応。重症化する前にストレスを軽減。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_3_number",
+                "label": "第三者コーチ3 番号",
+                "name": "third_party_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_third_party_3_title",
+                "label": "第三者コーチ3 タイトル",
+                "name": "third_party_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "個別の悩みに寄り添う"
+            },
+            {
+                "key": "field_third_party_3_description",
+                "label": "第三者コーチ3 説明",
+                "name": "third_party_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1セッション(60分/回)。仕事の悩み、人間関係、キャリアの迷い。個人ごとの課題に対応。カウンセリングとコーチングの融合。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_4_number",
+                "label": "第三者コーチ4 番号",
+                "name": "third_party_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_third_party_4_title",
+                "label": "第三者コーチ4 タイトル",
+                "name": "third_party_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "必要に応じて連携"
+            },
+            {
+                "key": "field_third_party_4_description",
+                "label": "第三者コーチ4 説明",
+                "name": "third_party_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "深刻な状態を察知したら、本人の同意を得て人事・産業医に連携。専門医療が必要な場合は、適切に紹介。予防と治療の橋渡し役。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_session",
+                "label": "フロー1 セッション番号",
+                "name": "flow_1_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "初回"
+            },
+            {
+                "key": "field_flow_1_title",
+                "label": "フロー1 タイトル",
+                "name": "flow_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "現状ヒアリングと信頼関係構築"
+            },
+            {
+                "key": "field_flow_1_duration",
+                "label": "フロー1 時間",
+                "name": "flow_1_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_1_description",
+                "label": "フロー1 説明",
+                "name": "flow_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "現在の仕事・生活の状況確認。ストレス要因の洗い出し。話しやすい雰囲気づくり。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_interval",
+                "label": "フロー1 次回予定",
+                "name": "flow_1_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1ヶ月後"
+            },
+            {
+                "key": "field_flow_2_session",
+                "label": "フロー2 セッション番号",
+                "name": "flow_2_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第2回以降"
+            },
+            {
+                "key": "field_flow_2_title",
+                "label": "フロー2 タイトル",
+                "name": "flow_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "継続的なメンタルケア"
+            },
+            {
+                "key": "field_flow_2_duration",
+                "label": "フロー2 時間",
+                "name": "flow_2_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_2_description",
+                "label": "フロー2 説明",
+                "name": "flow_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "前回からの変化を確認。新たな悩み・ストレスのヒアリング。小さな変化の積み重ねをサポート。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_2_interval",
+                "label": "フロー2 次回予定",
+                "name": "flow_2_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1ヶ月ごと"
+            },
+            {
+                "key": "field_flow_3_session",
+                "label": "フロー3 セッション番号",
+                "name": "flow_3_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "継続"
+            },
+            {
+                "key": "field_flow_3_title",
+                "label": "フロー3 タイトル",
+                "name": "flow_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月額サブスクで継続サポート"
+            },
+            {
+                "key": "field_flow_3_duration",
+                "label": "フロー3 時間",
+                "name": "flow_3_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_3_description",
+                "label": "フロー3 説明",
+                "name": "flow_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月1回のペースで継続。予兆の段階で対応し続ける。安心して話せる場を提供し続ける。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_3_interval",
+                "label": "フロー3 次回予定",
+                "name": "flow_3_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "継続"
+            },
+            {
+                "key": "field_target_section_title",
+                "label": "ターゲット セクションタイトル",
+                "name": "target_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな方に最適"
+            },
+            {
+                "key": "field_target_employee_1",
+                "label": "ターゲット従業員1",
+                "name": "target_employee_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "仕事のストレスを感じている方"
+            },
+            {
+                "key": "field_target_employee_2",
+                "label": "ターゲット従業員2",
+                "name": "target_employee_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "人間関係に悩んでいる方"
+            },
+            {
+                "key": "field_target_employee_3",
+                "label": "ターゲット従業員3",
+                "name": "target_employee_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "キャリアに迷いがある方"
+            },
+            {
+                "key": "field_target_employee_4",
+                "label": "ターゲット従業員4",
+                "name": "target_employee_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「誰にも相談できない」と感じている方"
+            },
+            {
+                "key": "field_target_employee_5",
+                "label": "ターゲット従業員5",
+                "name": "target_employee_5",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "過去にメンタル不調の経験がある方"
+            },
+            {
+                "key": "field_target_industry_1",
+                "label": "ターゲット業界1",
+                "name": "target_industry_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "IT/スタートアップ企業"
+            },
+            {
+                "key": "field_target_industry_2",
+                "label": "ターゲット業界2",
+                "name": "target_industry_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "高ストレス業種(営業・サービス業)"
+            },
+            {
+                "key": "field_target_industry_3",
+                "label": "ターゲット業界3",
+                "name": "target_industry_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "長時間労働が常態化している組織"
+            },
+            {
+                "key": "field_target_industry_4",
+                "label": "ターゲット業界4",
+                "name": "target_industry_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンタルヘルス対策を強化したい企業"
+            },
+            {
+                "key": "field_hr_benefits_title",
+                "label": "人事メリット セクションタイトル",
+                "name": "hr_benefits_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "管理職・人事部門のメリット"
+            },
+            {
+                "key": "field_hr_benefit_1_number",
+                "label": "人事メリット1 番号",
+                "name": "hr_benefit_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_hr_benefit_1_title",
+                "label": "人事メリット1 タイトル",
+                "name": "hr_benefit_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "休職・離職の予防"
+            },
+            {
+                "key": "field_hr_benefit_1_description",
+                "label": "人事メリット1 説明",
+                "name": "hr_benefit_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "予兆の段階で対応できるため、重症化を防止。突然の休職・退職を減らせる。組織運営の安定化。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_2_number",
+                "label": "人事メリット2 番号",
+                "name": "hr_benefit_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_hr_benefit_2_title",
+                "label": "人事メリット2 タイトル",
+                "name": "hr_benefit_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社員の本音の可視化"
+            },
+            {
+                "key": "field_hr_benefit_2_description",
+                "label": "人事メリット2 説明",
+                "name": "hr_benefit_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内では言えない本音を第三者が聴取。職場環境の改善点が明確になる。ハラスメントの早期発見も可能。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_3_number",
+                "label": "人事メリット3 番号",
+                "name": "hr_benefit_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_hr_benefit_3_title",
+                "label": "人事メリット3 タイトル",
+                "name": "hr_benefit_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司・人事の負担軽減"
+            },
+            {
+                "key": "field_hr_benefit_3_description",
+                "label": "人事メリット3 説明",
+                "name": "hr_benefit_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンタルケアを専門家に委託。上司は業務指導に集中できる。人事は制度設計に専念できる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_4_number",
+                "label": "人事メリット4 番号",
+                "name": "hr_benefit_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_hr_benefit_4_title",
+                "label": "人事メリット4 タイトル",
+                "name": "hr_benefit_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "組織全体の生産性向上"
+            },
+            {
+                "key": "field_hr_benefit_4_description",
+                "label": "人事メリット4 説明",
+                "name": "hr_benefit_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンタル不調による生産性低下を防止。心理的安全性の高い組織文化を醸成。エンゲージメント向上につながる。",
+                "rows": 3
+            },
+            {
+                "key": "field_period",
+                "label": "期間",
+                "name": "period",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月額サブスク(継続型)"
+            },
+            {
+                "key": "field_frequency",
+                "label": "頻度",
+                "name": "frequency",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月1回"
+            },
+            {
+                "key": "field_duration",
+                "label": "時間",
+                "name": "duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分/回"
+            },
+            {
+                "key": "field_format",
+                "label": "形式",
+                "name": "format",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1(完全個別対応)"
+            },
+            {
+                "key": "field_method",
+                "label": "実施方法",
+                "name": "method",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "オンライン/対面 選択可"
+            },
+            {
+                "key": "field_price",
+                "label": "価格",
+                "name": "price",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "月額10,000円/名(税込)"
+            },
+            {
+                "key": "field_min_participants",
+                "label": "最小参加人数",
+                "name": "min_participants",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1名から実施可能"
+            },
+            {
+                "key": "field_continuation",
+                "label": "継続サポート",
+                "name": "continuation",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "いつでも解約可能(最低利用期間なし)"
+            },
+            {
+                "key": "field_faq_1_question",
+                "label": "FAQ1 質問",
+                "name": "faq_1_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "カウンセリングとの違いは何ですか?"
+            },
+            {
+                "key": "field_faq_1_answer",
+                "label": "FAQ1 回答",
+                "name": "faq_1_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "カウンセリングは「治療」を目的としますが、本プログラムは「予防」が目的です。メンタル不調になる前の段階で、定期的にストレスケアを行います。必要に応じて専門医療機関への橋渡しも行います。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_2_question",
+                "label": "FAQ2 質問",
+                "name": "faq_2_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "どのような方が対象ですか?"
+            },
+            {
+                "key": "field_faq_2_answer",
+                "label": "FAQ2 回答",
+                "name": "faq_2_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "すでにメンタル不調で休職している方ではなく、「予防的にケアしたい方」が対象です。仕事のストレスを感じている、人間関係に悩んでいる、キャリアに迷いがある、など日常的な悩みを抱える方に最適です。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_3_question",
+                "label": "FAQ3 質問",
+                "name": "faq_3_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本人が「必要ない」と言っている場合は?"
+            },
+            {
+                "key": "field_faq_3_answer",
+                "label": "FAQ3 回答",
+                "name": "faq_3_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "強制ではなく、本人の希望が前提です。ただし、「予防的なケア」として定期的に話す場があることで、限界まで我慢せず早めに相談できるようになります。福利厚生の一環として気軽に利用できる環境づくりが重要です。",
+                "rows": 4
+            },
+            {
+                "key": "field_meta_description",
+                "label": "メタディスクリプション",
+                "name": "meta_description",
+                "type": "textarea",
+                "instructions": "SEO用のメタディスクリプション",
+                "required": 0,
+                "default_value": "社員のメンタルヘルスを予防的にケアするプログラム。月1回の1on1セッションで、休職・離職を未然に防ぐ。第三者だから話せる本音を引き出し、早期対応を実現。",
+                "rows": 3
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-mental-health-lp.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "メンタルヘルスケアプログラム用のカスタムフィールド",
+        "show_in_rest": 0
+    }
+]

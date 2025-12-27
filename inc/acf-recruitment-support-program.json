@@ -1,0 +1,956 @@
+[
+    {
+        "key": "group_recruitment_support_program",
+        "title": "中途採用者定着支援プログラム",
+        "fields": [
+            {
+                "key": "field_hero_title",
+                "label": "ヒーロータイトル",
+                "name": "hero_title",
+                "type": "textarea",
+                "instructions": "ファーストビューのメインタイトル",
+                "required": 0,
+                "default_value": "中途採用者の早期離職を防ぐには、<br>「組織への適応支援」が不可欠です。",
+                "rows": 3
+            },
+            {
+                "key": "field_hero_subtitle",
+                "label": "ヒーローサブタイトル",
+                "name": "hero_subtitle",
+                "type": "textarea",
+                "instructions": "ファーストビューのサブタイトル",
+                "required": 0,
+                "default_value": "スキル・経験は十分なのに、なぜ辞めてしまうのか。<br>その原因は「馴染めない不安」にあります。",
+                "rows": 2
+            },
+            {
+                "key": "field_hero_cta_text",
+                "label": "CTAボタンテキスト",
+                "name": "hero_cta_text",
+                "type": "text",
+                "instructions": "ヒーローセクションのボタンテキスト",
+                "required": 0,
+                "default_value": "無料相談を予約する"
+            },
+            {
+                "key": "field_pain_section_title",
+                "label": "痛みセクションタイトル",
+                "name": "pain_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな課題、抱えていませんか?"
+            },
+            {
+                "key": "field_pain_point_1_icon",
+                "label": "痛みポイント1 アイコン",
+                "name": "pain_point_1_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "💔"
+            },
+            {
+                "key": "field_pain_point_1_text",
+                "label": "痛みポイント1 テキスト",
+                "name": "pain_point_1_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "中途採用者が半年〜1年で辞めてしまう"
+            },
+            {
+                "key": "field_pain_point_2_icon",
+                "label": "痛みポイント2 アイコン",
+                "name": "pain_point_2_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "💰"
+            },
+            {
+                "key": "field_pain_point_2_text",
+                "label": "痛みポイント2 テキスト",
+                "name": "pain_point_2_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "採用・育成コストが無駄になっている"
+            },
+            {
+                "key": "field_pain_point_3_icon",
+                "label": "痛みポイント3 アイコン",
+                "name": "pain_point_3_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "😔"
+            },
+            {
+                "key": "field_pain_point_3_text",
+                "label": "痛みポイント3 テキスト",
+                "name": "pain_point_3_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「前の会社の方が良かった」と言われて退職される"
+            },
+            {
+                "key": "field_pain_point_4_icon",
+                "label": "痛みポイント4 アイコン",
+                "name": "pain_point_4_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "🤐"
+            },
+            {
+                "key": "field_pain_point_4_text",
+                "label": "痛みポイント4 テキスト",
+                "name": "pain_point_4_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「馴染めない」という本音を言い出せず、突然の退職"
+            },
+            {
+                "key": "field_pain_point_5_icon",
+                "label": "痛みポイント5 アイコン",
+                "name": "pain_point_5_icon",
+                "type": "text",
+                "instructions": "絵文字を入力",
+                "required": 0,
+                "default_value": "📊"
+            },
+            {
+                "key": "field_pain_point_5_text",
+                "label": "痛みポイント5 テキスト",
+                "name": "pain_point_5_text",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "即戦力として期待したのに、パフォーマンスが上がらない"
+            },
+            {
+                "key": "field_why_section_title",
+                "label": "なぜ組織適応支援に着目するのか セクションタイトル",
+                "name": "why_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "なぜ組織適応支援に着目するのか"
+            },
+            {
+                "key": "field_why_section_subtitle",
+                "label": "なぜ組織適応支援に着目するのか サブタイトル",
+                "name": "why_section_subtitle",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "スキルがあっても「馴染めない」が離職原因"
+            },
+            {
+                "key": "field_why_wrong_approach_1",
+                "label": "間違ったアプローチ1",
+                "name": "why_wrong_approach_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "研修を充実させる → 形式的で終わる"
+            },
+            {
+                "key": "field_why_wrong_approach_2",
+                "label": "間違ったアプローチ2",
+                "name": "why_wrong_approach_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンター制度を作る → 忙しくて機能しない"
+            },
+            {
+                "key": "field_why_wrong_approach_3",
+                "label": "間違ったアプローチ3",
+                "name": "why_wrong_approach_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "定期面談を実施 → 本音が言えない"
+            },
+            {
+                "key": "field_why_right_approach",
+                "label": "正しいアプローチ",
+                "name": "why_right_approach",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第三者による適応支援 → 安心して本音を話せる"
+            },
+            {
+                "key": "field_why_root_cause_title",
+                "label": "根本原因 タイトル",
+                "name": "why_root_cause_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "根本原因"
+            },
+            {
+                "key": "field_why_root_cause_1",
+                "label": "根本原因1",
+                "name": "why_root_cause_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「聞きにくい雰囲気」"
+            },
+            {
+                "key": "field_why_root_cause_2",
+                "label": "根本原因2",
+                "name": "why_root_cause_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「本音が言えない」"
+            },
+            {
+                "key": "field_why_root_cause_3",
+                "label": "根本原因3",
+                "name": "why_root_cause_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「期待に応えなきゃ」プレッシャー"
+            },
+            {
+                "key": "field_why_explanation_1",
+                "label": "説明1",
+                "name": "why_explanation_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "即戦力として期待されているため、基本的なことを聞けない"
+            },
+            {
+                "key": "field_why_explanation_2",
+                "label": "説明2",
+                "name": "why_explanation_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "試用期間中で評価が気になり、不安や不満を伝えられない"
+            },
+            {
+                "key": "field_why_explanation_3",
+                "label": "説明3",
+                "name": "why_explanation_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内の誰にも相談できず、孤立感が高まる"
+            },
+            {
+                "key": "field_limitation_section_title",
+                "label": "社内対応の限界 セクションタイトル",
+                "name": "limitation_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内対応の限界"
+            },
+            {
+                "key": "field_limitation_1_title",
+                "label": "限界1 タイトル",
+                "name": "limitation_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「聞きにくい」雰囲気"
+            },
+            {
+                "key": "field_limitation_1_description",
+                "label": "限界1 説明",
+                "name": "limitation_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "即戦力として期待されているため、基本的なことを聞けない。試用期間中で遠慮してしまう。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_2_title",
+                "label": "限界2 タイトル",
+                "name": "limitation_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「本音」が言えない"
+            },
+            {
+                "key": "field_limitation_2_description",
+                "label": "限界2 説明",
+                "name": "limitation_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "評価される立場のため、不安や不満を言えない。「前の会社では〜」と比較すると嫌がられる不安。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_3_title",
+                "label": "限界3 タイトル",
+                "name": "limitation_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "上司・人事も忙しい"
+            },
+            {
+                "key": "field_limitation_3_description",
+                "label": "限界3 説明",
+                "name": "limitation_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "丁寧にケアする時間が取れない現実。形式的な面談だけになってしまう。",
+                "rows": 3
+            },
+            {
+                "key": "field_limitation_4_title",
+                "label": "限界4 タイトル",
+                "name": "limitation_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「馴染めない」が見えにくい"
+            },
+            {
+                "key": "field_limitation_4_description",
+                "label": "限界4 説明",
+                "name": "limitation_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "表面的には問題なさそうに見える。限界を迎えて突然退職を申し出る。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_1_number",
+                "label": "第三者コーチ1 番号",
+                "name": "third_party_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_third_party_1_title",
+                "label": "第三者コーチ1 タイトル",
+                "name": "third_party_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本音を話せる安全な場"
+            },
+            {
+                "key": "field_third_party_1_description",
+                "label": "第三者コーチ1 説明",
+                "name": "third_party_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内の評価に関係ない第三者だからこそ、率直に話せる。不安・不満・戸惑いを全て受け止める。守秘義務を徹底した環境。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_2_number",
+                "label": "第三者コーチ2 番号",
+                "name": "third_party_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_third_party_2_title",
+                "label": "第三者コーチ2 タイトル",
+                "name": "third_party_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "入社初期の継続サポート"
+            },
+            {
+                "key": "field_third_party_2_description",
+                "label": "第三者コーチ2 説明",
+                "name": "third_party_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "入社1ヶ月目、3ヶ月目、6ヶ月目の3回。適応の各段階で発生する課題に対応。定着率が最も低い半年間を伴走。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_3_number",
+                "label": "第三者コーチ3 番号",
+                "name": "third_party_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_third_party_3_title",
+                "label": "第三者コーチ3 タイトル",
+                "name": "third_party_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "個別の悩みに寄り添う"
+            },
+            {
+                "key": "field_third_party_3_description",
+                "label": "第三者コーチ3 説明",
+                "name": "third_party_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1セッション(60分/回)。組織文化への適応、人間関係の悩み、前職との違いへの戸惑い。個人ごとの課題に対応。",
+                "rows": 3
+            },
+            {
+                "key": "field_third_party_4_number",
+                "label": "第三者コーチ4 番号",
+                "name": "third_party_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_third_party_4_title",
+                "label": "第三者コーチ4 タイトル",
+                "name": "third_party_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "人事部へのフィードバック"
+            },
+            {
+                "key": "field_third_party_4_description",
+                "label": "第三者コーチ4 説明",
+                "name": "third_party_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本人の同意を得た範囲で、人事部に状況共有。組織側の改善点も提案。双方向の適応を促進。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_session",
+                "label": "フロー1 セッション番号",
+                "name": "flow_1_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第1回(入社1ヶ月目)"
+            },
+            {
+                "key": "field_flow_1_title",
+                "label": "フロー1 タイトル",
+                "name": "flow_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "初期適応の確認"
+            },
+            {
+                "key": "field_flow_1_duration",
+                "label": "フロー1 時間",
+                "name": "flow_1_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_1_description",
+                "label": "フロー1 説明",
+                "name": "flow_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "入社後の率直な感想をヒアリング。困っていること、戸惑っていることの整理。小さな成功体験の発見。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_1_interval",
+                "label": "フロー1 次回までの期間",
+                "name": "flow_1_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2ヶ月後"
+            },
+            {
+                "key": "field_flow_2_session",
+                "label": "フロー2 セッション番号",
+                "name": "flow_2_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第2回(入社3ヶ月目)"
+            },
+            {
+                "key": "field_flow_2_title",
+                "label": "フロー2 タイトル",
+                "name": "flow_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "中期適応の深堀り"
+            },
+            {
+                "key": "field_flow_2_duration",
+                "label": "フロー2 時間",
+                "name": "flow_2_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_2_description",
+                "label": "フロー2 説明",
+                "name": "flow_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "組織文化への適応状況確認。人間関係の構築状況。期待とのギャップの調整。継続・退職の迷いがあれば整理。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_2_interval",
+                "label": "フロー2 次回までの期間",
+                "name": "flow_2_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3ヶ月後"
+            },
+            {
+                "key": "field_flow_3_session",
+                "label": "フロー3 セッション番号",
+                "name": "flow_3_session",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "第3回(入社6ヶ月目)"
+            },
+            {
+                "key": "field_flow_3_title",
+                "label": "フロー3 タイトル",
+                "name": "flow_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "定着確認と今後の展望"
+            },
+            {
+                "key": "field_flow_3_duration",
+                "label": "フロー3 時間",
+                "name": "flow_3_duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分"
+            },
+            {
+                "key": "field_flow_3_description",
+                "label": "フロー3 説明",
+                "name": "flow_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "半年間の振り返り。現在の満足度と課題。今後のキャリアビジョン確認。継続コーチングの提案。",
+                "rows": 3
+            },
+            {
+                "key": "field_flow_3_interval",
+                "label": "フロー3 次回までの期間",
+                "name": "flow_3_interval",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "(なし)"
+            },
+            {
+                "key": "field_target_section_title",
+                "label": "ターゲット セクションタイトル",
+                "name": "target_section_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "こんな方に最適"
+            },
+            {
+                "key": "field_target_employee_1",
+                "label": "ターゲット従業員1",
+                "name": "target_employee_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "中途入社1〜6ヶ月の方"
+            },
+            {
+                "key": "field_target_employee_2",
+                "label": "ターゲット従業員2",
+                "name": "target_employee_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "組織文化の違いに戸惑っている方"
+            },
+            {
+                "key": "field_target_employee_3",
+                "label": "ターゲット従業員3",
+                "name": "target_employee_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「聞きにくい」「言いにくい」と感じている方"
+            },
+            {
+                "key": "field_target_employee_4",
+                "label": "ターゲット従業員4",
+                "name": "target_employee_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "前職と比較して迷いがある方"
+            },
+            {
+                "key": "field_target_employee_5",
+                "label": "ターゲット従業員5",
+                "name": "target_employee_5",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "孤立感・疎外感を感じている方"
+            },
+            {
+                "key": "field_target_industry_1",
+                "label": "ターゲット業界1",
+                "name": "target_industry_1",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "IT/スタートアップ企業"
+            },
+            {
+                "key": "field_target_industry_2",
+                "label": "ターゲット業界2",
+                "name": "target_industry_2",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "成長フェーズの企業"
+            },
+            {
+                "key": "field_target_industry_3",
+                "label": "ターゲット業界3",
+                "name": "target_industry_3",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "組織拡大中の企業"
+            },
+            {
+                "key": "field_target_industry_4",
+                "label": "ターゲット業界4",
+                "name": "target_industry_4",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "中途採用比率の高い企業"
+            },
+            {
+                "key": "field_hr_benefits_title",
+                "label": "管理職・人事部門のメリット セクションタイトル",
+                "name": "hr_benefits_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "管理職・人事部門のメリット"
+            },
+            {
+                "key": "field_hr_benefit_1_number",
+                "label": "人事メリット1 番号",
+                "name": "hr_benefit_1_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1"
+            },
+            {
+                "key": "field_hr_benefit_1_title",
+                "label": "人事メリット1 タイトル",
+                "name": "hr_benefit_1_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "早期離職の防止"
+            },
+            {
+                "key": "field_hr_benefit_1_description",
+                "label": "人事メリット1 説明",
+                "name": "hr_benefit_1_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "「馴染めない」が理由の退職を防止。半年以内の離職率を大幅に削減。採用・育成コストの無駄を削減。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_2_number",
+                "label": "人事メリット2 番号",
+                "name": "hr_benefit_2_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "2"
+            },
+            {
+                "key": "field_hr_benefit_2_title",
+                "label": "人事メリット2 タイトル",
+                "name": "hr_benefit_2_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本音の可視化"
+            },
+            {
+                "key": "field_hr_benefit_2_description",
+                "label": "人事メリット2 説明",
+                "name": "hr_benefit_2_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "社内では言えない本音を第三者が聴取。組織側の改善点が明確になる。受け入れ体制の改善につながる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_3_number",
+                "label": "人事メリット3 番号",
+                "name": "hr_benefit_3_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3"
+            },
+            {
+                "key": "field_hr_benefit_3_title",
+                "label": "人事メリット3 タイトル",
+                "name": "hr_benefit_3_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "人事・上司の負担軽減"
+            },
+            {
+                "key": "field_hr_benefit_3_description",
+                "label": "人事メリット3 説明",
+                "name": "hr_benefit_3_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "心理的ケアを専門家に委託。人事は戦略的な採用活動に集中できる。上司は業務指導に専念できる。",
+                "rows": 3
+            },
+            {
+                "key": "field_hr_benefit_4_number",
+                "label": "人事メリット4 番号",
+                "name": "hr_benefit_4_number",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "4"
+            },
+            {
+                "key": "field_hr_benefit_4_title",
+                "label": "人事メリット4 タイトル",
+                "name": "hr_benefit_4_title",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "定着率の向上"
+            },
+            {
+                "key": "field_hr_benefit_4_description",
+                "label": "人事メリット4 説明",
+                "name": "hr_benefit_4_description",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "継続率の向上により組織が安定。即戦力が定着することで生産性向上。採用ブランディングにもプラス。",
+                "rows": 3
+            },
+            {
+                "key": "field_period",
+                "label": "期間",
+                "name": "period",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "3回セッション(6ヶ月間)"
+            },
+            {
+                "key": "field_frequency",
+                "label": "頻度",
+                "name": "frequency",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "入社1・3・6ヶ月目に実施"
+            },
+            {
+                "key": "field_duration",
+                "label": "時間",
+                "name": "duration",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "60分/回"
+            },
+            {
+                "key": "field_format",
+                "label": "形式",
+                "name": "format",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1on1(完全個別対応)"
+            },
+            {
+                "key": "field_method",
+                "label": "実施方法",
+                "name": "method",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "オンライン/対面 選択可"
+            },
+            {
+                "key": "field_price",
+                "label": "価格",
+                "name": "price",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "30,000円/名(税込)"
+            },
+            {
+                "key": "field_min_participants",
+                "label": "最小参加人数",
+                "name": "min_participants",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "1名から実施可能"
+            },
+            {
+                "key": "field_continuation",
+                "label": "継続サポート",
+                "name": "continuation",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "7ヶ月目以降、月額サブスクで継続サポート可能"
+            },
+            {
+                "key": "field_faq_1_question",
+                "label": "FAQ1 質問",
+                "name": "faq_1_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンター制度との違いは何ですか?"
+            },
+            {
+                "key": "field_faq_1_answer",
+                "label": "FAQ1 回答",
+                "name": "faq_1_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "メンター制度は社内の先輩社員が支援しますが、本プログラムは「評価に関係ない第三者」が対応します。そのため、本音で不安や不満を話しやすく、より深い心理的サポートが可能です。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_2_question",
+                "label": "FAQ2 質問",
+                "name": "faq_2_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "どのタイミングで導入するのが効果的ですか?"
+            },
+            {
+                "key": "field_faq_2_answer",
+                "label": "FAQ2 回答",
+                "name": "faq_2_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "入社と同時に本プログラムの存在を伝え、入社1ヶ月目から開始するのが最も効果的です。早期に「安心して話せる場」があることを知ることで、不安の蓄積を防げます。",
+                "rows": 4
+            },
+            {
+                "key": "field_faq_3_question",
+                "label": "FAQ3 質問",
+                "name": "faq_3_question",
+                "type": "text",
+                "instructions": "",
+                "required": 0,
+                "default_value": "本人が「問題ない」と言っていても効果はありますか?"
+            },
+            {
+                "key": "field_faq_3_answer",
+                "label": "FAQ3 回答",
+                "name": "faq_3_answer",
+                "type": "textarea",
+                "instructions": "",
+                "required": 0,
+                "default_value": "はい、効果があります。表面的には問題なく見えても、内面では戸惑いや不安を抱えているケースが多くあります。第三者との対話を通じて、本人も気づいていなかった違和感が言語化され、早期対処できます。",
+                "rows": 4
+            },
+            {
+                "key": "field_meta_description",
+                "label": "メタディスクリプション",
+                "name": "meta_description",
+                "type": "textarea",
+                "instructions": "SEO用のメタディスクリプション",
+                "required": 0,
+                "default_value": "中途採用者の早期離職を防ぐ定着支援プログラム。入社1・3・6ヶ月目の3回の1on1セッションで組織適応を支援。第三者だから話せる本音を引き出し、定着率を向上。",
+                "rows": 3
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-recruitment-support-lp.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "中途採用者定着支援プログラム用のカスタムフィールド",
+        "show_in_rest": 0
+    }
+]
